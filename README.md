@@ -7,8 +7,11 @@
 <img width="640" height="480" alt="IMG_1568" src="https://github.com/user-attachments/assets/6b753d27-96a1-4ffc-8506-a8ebe468f560" />
 <img width="640" height="480" alt="IMG_1604" src="https://github.com/user-attachments/assets/cb9b4180-3cf1-4657-aff1-8f7fc98f4b5a" />
 <img width="640" height="480" alt="IMG_1603" src="https://github.com/user-attachments/assets/e2d0e03f-0fb0-4e7a-95c7-555efbef059d" />
+
  **ВНИМАНИЕ!**  
+
 > Данная ОС является экспериментальной и всё ещё находится на стадии **Developer Release**. Установка полностью стирает выбранный диск!  
+
 > Пожалуйста, сначала тестируйте систему через виртуальную машину (**VMware, VirtualBox, QEMU, Bochs**) или используйте безопасный режим запуска без установки (**«Try darcy!»**).
 
 ---
